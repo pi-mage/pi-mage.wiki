@@ -4,5 +4,11 @@
 
 Site web prêt à l'emploi pour gérer ses photos simplement et y accéder n'importe où
 
+## Use case
+
+![](https://i.gyazo.com/b3c96385aa9d4a880bed5acc9ae75425.png)
+
 ## Architecture du projet 
 
+
+<img src="https://i.gyazo.com/cac87ccbd98570c7140b3466ee320aa0.png" width="600"/>
