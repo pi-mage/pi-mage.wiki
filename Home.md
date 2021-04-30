@@ -10,5 +10,11 @@ Site web prêt à l'emploi pour gérer ses photos simplement et y accéder n'imp
 
 ## Architecture du projet 
 
-
 <img src="https://i.gyazo.com/cac87ccbd98570c7140b3466ee320aa0.png" width="600"/>
+
+## Maquettes 
+
+### Page principale, liste de toutes les images et des catégories
+![](https://i.gyazo.com/a53f4154cdd6ff7db53d8eba2b30505c.jpg)
+
+
