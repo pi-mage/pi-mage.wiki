@@ -1,6 +1,4 @@
-# Développement avec IntelliJ
-
-## Automatiser la compilation SCSS
+# Automatiser la compilation SCSS
 
 Pour éviter d'avoir à tapper la commande `npm run dev` à chaque modification du style, on peut utiliser un plugin.
 Dans les paramètres de IntelliJ :
