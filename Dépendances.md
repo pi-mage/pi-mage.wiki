@@ -46,6 +46,17 @@ apt install php8.0
 apt install php-curl php-xml php-dom php-mbstring 
 composer update
 ```
+# Installation de SASS (pour SCSS)
+
+## Linux
+```SH
+sudo apt-get install sass
+```
+
+## MacOS
+```SH
+brew install sass/sass/sass
+```
 
 # Création du projet
 
