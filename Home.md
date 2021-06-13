@@ -6,11 +6,15 @@ Site web prêt à l'emploi pour gérer ses photos simplement et y accéder n'imp
 
 ## Use case
 
-![](https://i.gyazo.com/b3c96385aa9d4a880bed5acc9ae75425.png)
+![](https://i.gyazo.com/bee5918e20197e57ae4f6611895ef79a.png)
+
+## Separation user classique / user avancé
+
+<img src="https://i.gyazo.com/b51b483c21a4ffd8a35eb9125d8ae8aa.png" width="600"/>
 
 ## Architecture du projet 
 
-<img src="https://i.gyazo.com/cac87ccbd98570c7140b3466ee320aa0.png" width="600"/>
+<img src="https://i.gyazo.com/abb17947c9948c0fb9abab0e883a2af7.png" width="600"/>
 
 ## Gestion des algorithmes
 
